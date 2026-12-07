@@ -48,8 +48,7 @@ REM The layout is 100 columns: rules are 96 wide after a 2-space indent.
 echo.
 echo   %GREY%%DEC%%TL%%LINE:~0,94%%TR%%ASCII%%RESET%
 echo   %GREY%%VB%%RESET%  %BOLD%Config Colouring%RESET%                                                             %GREY%version 1.0.0%RESET%  %GREY%%VB%%RESET%
-echo   %GREY%%VB%%RESET%  Colours XCOM 2 config (.ini) files and marks lines the game would skip or misread. Its      %GREY%%VB%%RESET%
-echo   %GREY%%VB%%RESET%  colours are set in Tools, Options, Config Colouring, Colours.                               %GREY%%VB%%RESET%
+echo   %GREY%%VB%%RESET%  Colours XCOM 2 config (.ini) files and marks lines the game would skip or misread.          %GREY%%VB%%RESET%
 echo   %GREY%%DEC%%BL%%LINE:~0,94%%BR%%ASCII%%RESET%
 echo.
 

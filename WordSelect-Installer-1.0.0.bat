@@ -48,8 +48,7 @@ REM The layout is 100 columns: rules are 96 wide after a 2-space indent.
 echo.
 echo   %GREY%%DEC%%TL%%LINE:~0,94%%TR%%ASCII%%RESET%
 echo   %GREY%%VB%%RESET%  %BOLD%Word Select%RESET%                                                                  %GREY%version 1.0.0%RESET%  %GREY%%VB%%RESET%
-echo   %GREY%%VB%%RESET%  Double-click and Ctrl+Left/Right select words, not whole lines, in .uc, .ini and            %GREY%%VB%%RESET%
-echo   %GREY%%VB%%RESET%  localization files.                                                                         %GREY%%VB%%RESET%
+echo   %GREY%%VB%%RESET%  Double-click and Ctrl+Left/Right select words, not whole lines.                             %GREY%%VB%%RESET%
 echo   %GREY%%DEC%%BL%%LINE:~0,94%%BR%%ASCII%%RESET%
 echo.
 

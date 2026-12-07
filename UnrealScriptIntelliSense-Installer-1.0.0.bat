@@ -48,11 +48,8 @@ REM The layout is 100 columns: rules are 96 wide after a 2-space indent.
 echo.
 echo   %GREY%%DEC%%TL%%LINE:~0,94%%TR%%ASCII%%RESET%
 echo   %GREY%%VB%%RESET%  %BOLD%UnrealScript IntelliSense%RESET%                                                    %GREY%version 1.0.0%RESET%  %GREY%%VB%%RESET%
-echo   %GREY%%VB%%RESET%  Semantic colouring that follows the editor's theme, completion, parameter help, Go to       %GREY%%VB%%RESET%
-echo   %GREY%%VB%%RESET%  Definition (F12) in a peek, Find All References (Shift+F12), coloured Quick Info, brace     %GREY%%VB%%RESET%
-echo   %GREY%%VB%%RESET%  matching, outlining and a navigation bar for .uc and .uci files, macros included, from      %GREY%%VB%%RESET%
-echo   %GREY%%VB%%RESET%  an index of SrcOrig and the open mod that is cached on disk. Its colours are set in         %GREY%%VB%%RESET%
-echo   %GREY%%VB%%RESET%  Tools, Options, UnrealScript IntelliSense, Colours.                                         %GREY%%VB%%RESET%
+echo   %GREY%%VB%%RESET%  Semantic colouring, completion, peek chaining, references, an event map, brace matching,    %GREY%%VB%%RESET%
+echo   %GREY%%VB%%RESET%  macro resolution, override stubs, in-app help, and a cached index.                          %GREY%%VB%%RESET%
 echo   %GREY%%DEC%%BL%%LINE:~0,94%%BR%%ASCII%%RESET%
 echo.
 
