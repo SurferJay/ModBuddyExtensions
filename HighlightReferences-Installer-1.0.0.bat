@@ -48,8 +48,7 @@ REM The layout is 100 columns: rules are 96 wide after a 2-space indent.
 echo.
 echo   %GREY%%DEC%%TL%%LINE:~0,94%%TR%%ASCII%%RESET%
 echo   %GREY%%VB%%RESET%  %BOLD%Highlight References%RESET%                                                         %GREY%version 1.0.0%RESET%  %GREY%%VB%%RESET%
-echo   %GREY%%VB%%RESET%  Highlights every use of the selected text, or of the word under the caret, in .uc, .ini     %GREY%%VB%%RESET%
-echo   %GREY%%VB%%RESET%  and localization files.                                                                     %GREY%%VB%%RESET%
+echo   %GREY%%VB%%RESET%  Highlights every use of the selected text, or of the word under the caret.                  %GREY%%VB%%RESET%
 echo   %GREY%%DEC%%BL%%LINE:~0,94%%BR%%ASCII%%RESET%
 echo.
 

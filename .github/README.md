@@ -1,8 +1,11 @@
 # ModBuddy Extentions by SurferJay
 A collection of Visual Studio Extensions for the XCOM 2's ModBuddy.
 
+<img src="Infographic-UnrealScriptIntelliSense.png" alt="IntelliSense Preview" width="45%"> <img src="Infographic-MiscExtensions.png" alt="Misc Preview" width="45%">
+
+
 ## Download
-**[Download Extensions](https://github.com/SurferJay/AddonGenie/releases/latest/download/AddonGenie.zip)**
+**[Download Extensions](https://github.com/SurferJay/ModBuddyReleases/releases/latest/download/ModBuddyExtensionsSJ.zip)**
 
 ## Install
 1. Extract the zip to any location.
@@ -22,4 +25,4 @@ A collection of Visual Studio Extensions for the XCOM 2's ModBuddy.
  ## License
  
  The extensions are free software: anyone may use, change and reshare them, as long as what they share stays open too. The
-full terms are the GPL v3 or later, in [LICENSE](https://github.com/SurferJay/AddonGenie/blob/main/.github/LICENSE).
+full terms are the GPL v3 or later, in [LICENSE](https://github.com/SurferJay/ModBuddyExtensions/blob/main/.github/LICENSE).
